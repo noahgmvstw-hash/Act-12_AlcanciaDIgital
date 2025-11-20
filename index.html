@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><!--Garcia Mendez Eric Noe     Act-12   Alcancia digital-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancía Digital</title>
+    <style>
+        body{
+            font-family: Arial;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        h1{
+            text-align: center;
+        }
+
+        .contenedor{
+            width: 300px;
+            margin: auto;
+            background: rgb(171, 227, 255);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button{
+            margin-top: 10px;
+            width: 100%;
+            padding: 10px;
+            list-style: none;
+            border-radius: 50px;
+            background-color: black;
+            color:white;
+        }
+
+        #lista{
+            margin-top: 20px;
+            background: #fffefe;
+            padding: 10px;
+            border-radius: 5px;
+            height: 150px;
+            overflow-y: auto;
+        }
+
+        input, select{
+            background-color: white;
+            border-style: none;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alcancía Digital</h1>
+    </header>
+
+    <main>
+        <div class="contenedor">
+
+            <p><b>Agregar dinero:</b></p>
+            <select id="monto">
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+            <button id="btnGuardar">Guardar</button>
+            <p><b>Retirar dinero:</b></p>
+            <input type="number" id="retiro" placeholder="Cantidad">
+            <button id="btnRetirar">Retirar</button>
+            <p><b>Total ahorrado:</b></p>
+            <p id="total">$0</p>
+            <div id="lista"></div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+
+<script src="js/myScript.js"></script>
+
+</body>
+</html>
